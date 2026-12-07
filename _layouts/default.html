@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+<script>
+// Same theme as the landing page: a choice saved there wins, otherwise the system setting.
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('theme'); } catch (e) {}
+  if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+})();
+</script>
+<style>
+@font-face{font-family:Manrope;font-weight:500;font-display:swap;src:url({{ '/assets/Manrope_500Medium.ttf' | relative_url }}) format("truetype")}
+@font-face{font-family:Manrope;font-weight:700;font-display:swap;src:url({{ '/assets/Manrope_700Bold.ttf' | relative_url }}) format("truetype")}
+@font-face{font-family:Manrope;font-weight:800;font-display:swap;src:url({{ '/assets/Manrope_800ExtraBold.ttf' | relative_url }}) format("truetype")}
+/* limono lime: #C8F03C on dark, the darker #7FA80F on the light cream (readable). */
+:root{--bg:#F7F5F0;--text:#1C1B2E;--muted:#6B6980;--accent:#5146E6;--line:rgba(28,27,46,.09);--lime:#7FA80F}
+:root[data-theme=dark]{--bg:#15141E;--text:#F2F1F7;--muted:#9E9CB3;--accent:#8A82FF;--line:rgba(255,255,255,.08);--lime:#C8F03C}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#15141E;--text:#F2F1F7;--muted:#9E9CB3;--accent:#8A82FF;--line:rgba(255,255,255,.08);--lime:#C8F03C}}
+*{box-sizing:border-box}
+html{background:var(--bg);color:var(--text);font:500 17px/1.65 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0}
+.wrap{max-width:720px;margin:0 auto;padding:32px 24px 64px}
+.top{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding-bottom:24px;margin-bottom:32px;border-bottom:1px solid var(--line)}
+.wordmark{font-weight:800;font-size:24px;letter-spacing:-.02em;color:var(--lime);text-decoration:none}
+.top nav a{color:var(--muted);text-decoration:none;font-size:15px;margin-left:18px}
+.top nav a:hover{color:var(--accent)}
+h1{font-weight:800;font-size:clamp(28px,4vw,36px);line-height:1.15;letter-spacing:-.02em;margin:0 0 16px}
+h2{font-weight:800;font-size:21px;letter-spacing:-.01em;margin:36px 0 8px}
+h3{font-weight:700;font-size:18px;margin:28px 0 6px}
+p,ul,ol{margin:0 0 14px}
+a{color:var(--accent)}
+code{font-size:.9em}
+footer{margin-top:48px;padding-top:20px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="wordmark" href="{{ '/' | relative_url }}">Pronounce Gym</a>
+    <nav><a href="{{ '/support.html' | relative_url }}">Support</a><a href="{{ '/privacy.html' | relative_url }}">Privacy</a><a href="mailto:lukasz@kincel.pl">Contact</a></nav>
+  </header>
+  <main>
+{{ content }}
+  </main>
+  <footer>© 2026 limono · <a href="mailto:lukasz@kincel.pl">lukasz@kincel.pl</a></footer>
+</div>
+</body>
+</html>

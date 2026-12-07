@@ -1,0 +1,5 @@
+title: Pronounce Gym
+description: Offline English pronunciation practice. Everything runs on your phone.
+url: https://pronouncegym.com
+plugins:
+  - jekyll-seo-tag
