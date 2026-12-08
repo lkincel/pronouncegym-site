@@ -1,0 +1,17 @@
+# Pronounce Gym
+
+> Offline English pronunciation practice for iPhone and Android. Type any English phrase, record yourself and get a score in a second or two, with the syllables that need work highlighted. Speech recognition and scoring run on the phone; recordings never leave it.
+
+Key facts:
+
+- Platforms: iPhone and Android, coming soon to the App Store and Google Play.
+- Price: free, 20 scored attempts a day. No account and no ads.
+- Accent: American English, for scoring and for the reference voice.
+- Works fully offline. Anonymous usage statistics only, no recordings or typed text are sent (see the privacy policy).
+- Made by Łukasz Kincel (limono), https://kincel.pl. Contact: lukasz@kincel.pl
+
+## Pages
+
+- [Home](https://pronouncegym.com/): what the app does, FAQ
+- [Privacy policy](https://pronouncegym.com/privacy.html): what stays on the phone and what is sent
+- [Support](https://pronouncegym.com/support.html): how to get help or report a wrong score

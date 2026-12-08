@@ -1,0 +1,5 @@
+# Pronounce Gym: everything here is public. Search engines and AI crawlers are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://pronouncegym.com/sitemap.xml
