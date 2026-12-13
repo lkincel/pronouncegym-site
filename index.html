@@ -22,12 +22,13 @@
 {"@context":"https://schema.org","@type":"MobileApplication","name":"Pronounce Gym","url":"https://pronouncegym.com/",
  "description":"Offline English pronunciation practice: type any phrase, record yourself and see which sounds to work on.",
  "applicationCategory":"EducationalApplication","operatingSystem":"iOS, Android","inLanguage":"en",
- "image":"https://pronouncegym.com/assets/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},
+ "image":"https://pronouncegym.com/assets/og.png","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://apps.apple.com/app/id6842149327",
  "author":{"@type":"Person","name":"Łukasz Kincel","url":"https://kincel.pl"}}
 </script>
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/icon.png">
+<meta name="apple-itunes-app" content="app-id=6842149327">
 <script>
 // Theme before first paint: a saved choice wins, otherwise the system setting. Stored only in this browser.
 (function () {
@@ -102,7 +103,7 @@ h1 em{font-style:normal;color:var(--accent);transition:color .4s var(--ease)}
 /* The Google PNG has transparent padding: 168 of its 250 px are the badge. */
 .badge .google{height:71.4px;width:auto;margin:-11.4px -11px}
 a.badge:hover{transform:translateY(-2px)}
-.badge[aria-disabled=true]{cursor:default}
+.badge[aria-disabled=true]{cursor:default;opacity:.45;filter:grayscale(1)}
 .badge .apple-white{display:none}
 :root[data-mode=dark] .badge .apple-black{display:none}
 :root[data-mode=dark] .badge .apple-white{display:block}
@@ -177,9 +178,9 @@ footer .by{margin-left:auto}
     <div class="wave in" style="--d:1" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     <h1 class="in" style="--d:2">Say it. <em>See which sounds</em> to work on.</h1>
     <p class="lead in" style="--d:3">Type any English phrase, record yourself and get a score in a second or two, with the syllables that need work highlighted. Everything runs on your phone.</p>
-    <!-- Store links: put the listing URL in href and drop aria-disabled when the app is live. -->
+    <!-- Store links: Google Play stays aria-disabled until the Android app is live; then add its href. -->
     <div class="stores in" style="--d:4">
-      <a class="badge" aria-disabled="true" aria-label="Download on the App Store (coming soon)">
+      <a class="badge" href="https://apps.apple.com/app/id6842149327" aria-label="Download on the App Store">
         <img class="apple apple-black" src="assets/badge-app-store-black.svg" alt="Download on the App Store">
         <img class="apple apple-white" src="assets/badge-app-store-white.svg" alt="Download on the App Store">
       </a>
@@ -187,7 +188,7 @@ footer .by{margin-left:auto}
         <img class="google" src="assets/badge-google-play.png" alt="Get it on Google Play">
       </a>
     </div>
-    <p class="soon in" style="--d:5">Coming soon to iPhone and Android.</p>
+    <p class="soon in" style="--d:5">Out now on iPhone. Android coming soon.</p>
     <ul>
       <li class="in" style="--d:6">Practise any text you like, not only a fixed lesson list</li>
       <li class="in" style="--d:7">Hear a natural reference voice, then yourself</li>
@@ -220,7 +221,7 @@ footer .by{margin-left:auto}
   </details>
   <details>
     <summary>Is it free?</summary>
-    <p>Yes, with 20 scored attempts a day. There is no account, no ads and no tracking.</p>
+    <p>Yes, with no limits. There is no account, no subscription and no ads.</p>
   </details>
   <details>
     <summary>Something sounds wrong, or I have an idea</summary>

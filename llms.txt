@@ -4,8 +4,8 @@
 
 Key facts:
 
-- Platforms: iPhone and Android, coming soon to the App Store and Google Play.
-- Price: free, 20 scored attempts a day. No account and no ads.
+- Platforms: iPhone, out now on the App Store (https://apps.apple.com/app/id6842149327). Android coming soon to Google Play.
+- Price: free, no limits. No account, no subscription and no ads.
 - Accent: American English, for scoring and for the reference voice.
 - Works fully offline. Anonymous usage statistics only, no recordings or typed text are sent (see the privacy policy).
 - Made by Łukasz Kincel (limono), https://kincel.pl. Contact: lukasz@kincel.pl
